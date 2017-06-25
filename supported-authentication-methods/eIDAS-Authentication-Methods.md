@@ -1,0 +1,1 @@
+eIDAS is not a standalone Single Sign-On solution but a compatibility layer between different eID integrations. Thus, eIDAS does not perform the authentication itself and relies on the eID integration of the chosen target.

@@ -21,7 +21,7 @@ A SAML authentication process is as follows (cf. the sequence diagram shown belo
 1. MOA-ID validates the citizen’s qualified signature, validates the signature on the identity link containing the sector-specific identifier, and verifies the link between the identifier and the signature certificate expressed by the identity link. 
 1. A SAML assertion is created and the SAML authentication response is returned in response to the request issued by the service provider in step 2.
 
-![Message flow for the Austrian eID](https://github.com/RUB-NDS/FutureTrust/blob/master/austria_overview.png)
+![Message flow for the Austrian eID](images/image5.png)
 
 Message flow for the Austrian eID
 
