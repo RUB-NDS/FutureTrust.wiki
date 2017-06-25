@@ -6,7 +6,7 @@ The following table gives a general overview of the authentication protocols use
 
 | Country            | SAML               | OpenID                               | OpenID Connect | Other Protocols        |
 | ------------------ | ------------------ | ------------------------------------ | -------------- | ---------------------- |
-| [Austria]()        | Yes                |                                      |                | OAuth                  |
+| [Austria](Austria-Overview)        | Yes                |                                      |                | OAuth                  |
 | [Belgium]()        |                    |                                      |                |                        |
 | [Bulgaria]()       | Yes                |                                      | Yes            |                        |
 | [Croatia]()        |                    |                                      |                |                        |
