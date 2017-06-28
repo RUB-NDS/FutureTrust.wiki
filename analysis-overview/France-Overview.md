@@ -22,7 +22,7 @@ An abstract overview of the protocol flow in France Connect is depicted in the F
 1. The IdP responds with the data in step 9.
 1. The next steps, depicted in the Figure 1, address the logout of the user at the SP and thus will not be explained further.
 
-The authentication flow strictly follows the OpenID Connect specification by using the code flow (Section 3.1)<sup name="reference_2">[\[2\]](#footnote_2)</sup>. Interestingly, France Connect does not specify the usage of additional security mechanisms like PKCE<sup name="reference_3">[\[3\]](#footnote_3)</sup>.
+The authentication flow strictly follows the OpenID Connect specification by using the code flow (Section 3.1) ((OIDF), OpenID Connect Core 1.0, 2014)<sup name="reference_2">[\[2\]](#footnote_2)</sup>. Interestingly, France Connect does not specify the usage of additional security mechanisms like PKCE<sup name="reference_3">[\[3\]](#footnote_3)</sup>.
 
 ![France Connect protocol flow](images/image7.png)
 
