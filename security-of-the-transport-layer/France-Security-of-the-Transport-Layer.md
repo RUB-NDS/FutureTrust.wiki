@@ -1,0 +1,1 @@
+France Connect does not specify any limitation regarding the TLS channel.
