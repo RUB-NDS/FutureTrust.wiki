@@ -6,7 +6,7 @@ According to Section 2.1 of (BSI TR-03124-1, 2015), the infrastructure consists 
 - eID-Client: client which interfaces with the eID card
 - eID-Server: server component of the eID infrastructure
 
-The online authentication at the eService can be performed in two different ways: SOAP and SAML (see Section 4.6.1 and 4.6.2).
+The online authentication at the eService can be performed in two different ways: SOAP and SAML (see [SOAP profile](#soap-profile) and [SAML profile](#saml-profile)).
 
 ### SOAP profile ###
 
@@ -33,7 +33,9 @@ In the second message flow (SOAP interaction) the following steps are performed 
 Figure 2 General message flow during SOAP interaction (BSI TR-03130-1, 2016)
 
 In the last message flow (SOAP completion) the following steps are performed (see Figure 3):
+
 1) The eService responds to the reconnection of the eID-Client with a new URL.
+
 2-3) The eID-Client forwards the URL to the browser, the browser visits the URL.
 
 ![General message flow during completion (SOAP) (BSI TR-03130-1, 2016)](images/image10.png)
@@ -48,7 +50,9 @@ In the second variant, the eID-Server communicates with the eService indirectly 
 * SAML Completion
 
 In the first message flow (Initiation) the following steps are performed (see Figure 4):
+
 1-3) These steps are identical to the steps in the SOAP profile.
+
 4-5) The eID-Client is redirected to the SAML Processor with an AuthnRequest.
 
 ![General message flow during SAML Initiation (BSI TR-03130-1, 2016)](images/image11.png)
@@ -61,9 +65,12 @@ The second message flow (Interaction) is identical to the message flow presented
 
 Figure 5 General message flow during SAML Interaction (BSI TR-03130-1, 2016)
 
-The last message flow (Completion) proceeds in these steps (See Figure 8):
+The last message flow (Completion) proceeds in these steps (See Figure 5):
+
 1-2) SAML Processor redirects the eID-Client with an AuthnResponse to the eService.
+
 3) The eService responds with a new URL.
+
 4-5) The eID-Client forwards the URL to the browser; the browser visits the URL.
 
 ![General message flow during SAML Completion (BSI TR-03130-1, 2016)](images/image13.png)
