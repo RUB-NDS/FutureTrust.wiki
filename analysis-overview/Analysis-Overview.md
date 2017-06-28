@@ -1,8 +1,8 @@
-We analyze different properties of the eID services: supported authentication mechanisms (username/password or smartcard), supported Single Sign-On protocols (e.g. SAML<sup id="reference_1">[\[1\]](#footnote_1)</sup>, OpenID<sup id="reference_2">[\[2\]](#footnote_2)</sup>, OpenID Connect<sup id="reference_3">[\[3\]](#footnote_3)</sup>), and supported/required devices (e.g. browser, mobile device, native application). Our analysis is conducted by analyzing the eID service metadata as well as by testing the provided endpoints (if available).
+We analyze different properties of the eID services: supported authentication mechanisms (username/password or smartcard), supported Single Sign-On protocols (e.g. SAML<sup id="reference_1">[\[1\]](#footnote_1)</sup>, OpenID<sup id="reference_2">[\[2\]](#footnote_2)</sup>, OpenID Connect<sup id="reference_3">[\[3\]](#footnote_3)</sup>), and supported/required devices (e.g. browser, mobile device, native application). Our analysis is conducted by investigating the eID service metadata as well as by testing the provided endpoints (if available).
 
-In this section, we provide a generic overview regarding the different eID infrastructures and the supported authentication mechanisms. The results provide a common basis to compare the interoperability of different infrastructures, regarding their security and compatibility.
+In the following, we provide a generic overview regarding the different eID infrastructures and the supported authentication mechanisms. The results provide a common basis to compare the interoperability of different infrastructures, regarding their security and compatibility. 
 
-The following table gives a general overview of the authentication protocols used in eID services. Further details about the eID services are then summarized below.
+The following table gives a general overview of the authentication protocols used in eID services. 
 
 | Country                                   | SAML               | OpenID                               | OpenID Connect | Other Protocols        |
 | :---------------------------------------- | :----------------- | :----------------------------------- | :------------- | :--------------------- |
