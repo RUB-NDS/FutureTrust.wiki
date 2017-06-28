@@ -27,4 +27,4 @@ Figure 1 Message flow for the Austrian eID
 
 ## References ##
 
-<b id="footnote">1.</b> [^](#reference) Austrian Citizen Card (2014) Technical Specification version 1.2. (2014). https://www.buergerkarte.at/konzept/securitylayer/spezifikation/20140114-en/
+<b id="footnote">1.</b> [\^](#reference) Austrian Citizen Card (2014) Technical Specification version 1.2. (2014). https://www.buergerkarte.at/konzept/securitylayer/spezifikation/20140114-en/
