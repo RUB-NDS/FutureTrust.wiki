@@ -10,14 +10,21 @@ The architecture consists of the following parts, see Figure 1:
 
 Figure 1 Norwegian eID Service Architecture (Direktoratet for forvaltning og IKT, 2014)
 
-The authentication process relies on the SAML 2 messages. The user communicates with the ID-Porten using SAML HTTP Redirect/POST binding. The direct communication between the Service Provider and ID-Porten is established with the SAML SOAP binding. The process works as follows:<br/>
-1) The end user visits the Service Provider.<br/>
-2) The Service Provider creates an authentication request and redirects the user to the ID-Porten.<br/>
-3) - 4) ID-Porten evaluates the required security level, chooses the appropriate eID provider, and the user authenticates at this eID provider.<br/>
-5) After a successful authentication, ID-Porten sends a Response to the Service Provider.<br/>
-6) Service Provider verifies the user identity by sending a SAML Request over SOAP to the ID-Porten.<br/>
-7) ID-Porten delivers personal information about the end user.<br/>
-8) End user can access the desired Service Provider.
+The authentication process relies on the SAML 2 messages. The user communicates with the ID-Porten using SAML HTTP Redirect/POST binding. The direct communication between the Service Provider and ID-Porten is established with the SAML SOAP binding. The process works as follows:
+
+1\) The end user visits the Service Provider.
+
+2\) The Service Provider creates an authentication request and redirects the user to the ID-Porten.
+
+3-4) ID-Porten evaluates the required security level, chooses the appropriate eID provider, and the user authenticates at this eID provider.
+
+5\) After a successful authentication, ID-Porten sends a Response to the Service Provider.
+
+6\) Service Provider verifies the user identity by sending a SAML Request over SOAP to the ID-Porten.
+
+7\) ID-Porten delivers personal information about the end user.
+
+8\) End user can access the desired Service Provider.
 
 In addition to the login procedure, the specification describes SAML logout<sup id="reference_3">[\[3\]](#footnote_3)</sup>.
 
