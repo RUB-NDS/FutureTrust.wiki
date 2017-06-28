@@ -68,4 +68,4 @@
     - [Turkey](Turkey-Authentication-Methods)
     - [United Kingdom](United-Kingdom-Authentication-Methods)
     - [eIDAS](eIDAS-Authentication-Methods)
-- [[Supported Authentication Methods]]
+- [[Security of the Transport Layer]]
