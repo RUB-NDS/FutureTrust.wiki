@@ -9,7 +9,7 @@ In France Connect three different entities are introduced:
 * The Identity Provider (IdP) – manages the identities of multiple users, processes incoming authentication requests, and issues authentication tokens for authenticated users. In France Connect the IdP is called FC.
 * The user – starts the authentication at the SP by navigating his browser and authenticates at the IdP.
 
-An abstract overview of the protocol flow in France Connect is depicted in the Figure below and described further.
+An abstract overview of the protocol flow in France Connect is depicted in the Figure 1 and described further.
 
 1. In the first step of the protocol the user navigates his browser to the SP and starts the authentication by clicking on the button “France Connect”.
 1. The SP generates an authentication request and redirects the user to the IdP.
@@ -20,13 +20,13 @@ An abstract overview of the protocol flow in France Connect is depicted in the F
 1. In step 7, the SP receives as an answer the ID token of the user and verifies it.
 1. In step 8, the SP can request more data regarding the authenticated user by calling the User Info endpoint at the IdP.
 1. The IdP responds with the data in step 9.
-1. The next steps, depicted in the Figure below, address the logout of the user at the SP and thus will not be explained further.
+1. The next steps, depicted in the Figure 1, address the logout of the user at the SP and thus will not be explained further.
 
 The authentication flow strictly follows the OpenID Connect specification by using the code flow (Section 3.1)<sup id="reference_2">[\[2\]](#footnote_2)</sup>. Interestingly, France Connect does not specify the usage of additional security mechanisms like PKCE<sup id="reference_3">[\[3\]](#footnote_3)</sup>.
 
 ![France Connect protocol flow](images/image7.png)
 
-France Connect protocol flow<sup id="reference_4">[\[4\]](#footnote_4)</sup>.
+Figure 1 France Connect protocol flow<sup id="reference_4">[\[4\]](#footnote_4)</sup>
 
 ## References ##
 <b id="footnote_1">1.</b> [^](#reference_1) FranceConnect. (2017). Mon projet FranceConnect. Mon projet FranceConnect. Von https://franceconnect.gouv.fr/fournisseur-service abgerufen<br/>
