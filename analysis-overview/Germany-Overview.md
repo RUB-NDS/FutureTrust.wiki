@@ -65,11 +65,11 @@ The second message flow (Interaction) is identical to the message flow presented
 
 Figure 5 General message flow during SAML Interaction (BSI TR-03130-1, 2016)
 
-The last message flow (Completion) proceeds in these steps (See Figure 5):
+The last message flow (Completion) proceeds in these steps (See Figure 6):
 
 1-2) SAML Processor redirects the eID-Client with an AuthnResponse to the eService.
 
-3) The eService responds with a new URL.
+3\) The eService responds with a new URL.
 
 4-5) The eID-Client forwards the URL to the browser; the browser visits the URL.
 
