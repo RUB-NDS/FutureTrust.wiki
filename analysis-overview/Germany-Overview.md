@@ -22,10 +22,15 @@ In the first message flow (SOAP initiation) the eService generates a unique URL,
 Figure 1 General message flow during initiation (SOAP) (BSI TR-03130-1, 2016) 
 
 In the second message flow (SOAP interaction) the following steps are performed (see Figure 2):
+
 1-2) The eService requests an authentication.
-3) The eService transmits necessary parameters for the connection from the eID-Server to the eID-Client.
-4) The eID-Client establishes a secure connection to the eID-Server and performs necessary steps for the authentication.
-5) The eID-Client signals that step 4 is done and initiates a reconnection.
+
+3\) The eService transmits necessary parameters for the connection from the eID-Server to the eID-Client.
+
+4\) The eID-Client establishes a secure connection to the eID-Server and performs necessary steps for the authentication.
+
+5\) The eID-Client signals that step 4 is done and initiates a reconnection.
+
 6-7) The eService fetches the result of the authentication.
 
 ![General message flow during SOAP interaction (BSI TR-03130-1, 2016)](images/image9.png)
@@ -34,7 +39,7 @@ Figure 2 General message flow during SOAP interaction (BSI TR-03130-1, 2016)
 
 In the last message flow (SOAP completion) the following steps are performed (see Figure 3):
 
-1) The eService responds to the reconnection of the eID-Client with a new URL.
+1\) The eService responds to the reconnection of the eID-Client with a new URL.
 
 2-3) The eID-Client forwards the URL to the browser, the browser visits the URL.
 
