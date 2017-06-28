@@ -4,4 +4,4 @@ eID Card is a smart card containing X.509 certificate which is used for authenti
 
 The authentication for online banking relies mainly on username/password + One-Time-Password (OTP) authentication. The OTP can be acquired via SMS, hardware or mobile app generators. Some banks also implemented authentication via eID card.
 
-Since there is neither central mechanism for authentication nor an available framework, the services implement the authentication via the eID card and other means on their own. The planned, SAML-based centralized authentication system (see Section [4.6](Georgia-Overview) aims to simplify integration of eID card as an authentication method in the relying party systems.
+Since there is neither central mechanism for authentication nor an available framework, the services implement the authentication via the eID card and other means on their own. The planned, SAML-based centralized authentication system (see Section [[Georgia Overview]] aims to simplify integration of eID card as an authentication method in the relying party systems.
