@@ -96,5 +96,5 @@ There is no information available on status of the project.
 Open eID is a Java implementation of the PACE, Terminal Authentication and Chip Authentication protocols for the German eID. It provides an eID-client in form of browser extensions for Firefox, Firefox Mobile and Chrome and an Android app. It claims to conform to (BSI TR-03110, 2015) and (BSI TR-03112, 2015). A closed-source eID-Server is being developed. There is no information available on the status of the project.
 
 ## References ##
-<b id="footnote_1">1.</b> [^](#reference_1) eID Connect. (2012). Research Center for Information Technology (FZI). eID Connect: Home. http://www.eid-connect.de/index.php?id=17&L=2.<br/>
+<a name="footnote_1">1.</a> [^](#reference_1) eID Connect. (2012). Research Center for Information Technology (FZI). eID Connect: Home. http://www.eid-connect.de/index.php?id=17&L=2.<br/>
 <b id="footnote_2">2.</b> [^](#reference_2) Fraunhofer Open eID. (2016). Fraunhofer. Open eID Fraunhofer download | SourceForge.net. https://sourceforge.net/projects/open-eid/.
