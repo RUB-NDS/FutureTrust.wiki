@@ -1,4 +1,4 @@
-Norway uses SAML 2.0 for their eID services. According to the specification (Direktoratet for forvaltning og IKT, 2014)<sup id="reference_1">[\[1\]](#footnote_1)</sup>, the architecture is heavily based on the Danish version of eGov profile. Further technical information can also be found in (Nets Norway AS, 2015)<sup id="reference_2">[\[2\]](#footnote_2)</sup>.
+Norway uses SAML 2.0 for their eID services. According to the specification (Direktoratet for forvaltning og IKT, 2014)<sup name="reference_1">[\[1\]](#footnote_1)</sup>, the architecture is heavily based on the Danish version of eGov profile. Further technical information can also be found in (Nets Norway AS, 2015)<sup name="reference_2">[\[2\]](#footnote_2)</sup>.
 
 The architecture consists of the following parts, see Figure 1:
 - User agent (Web browser)
@@ -26,9 +26,8 @@ The authentication process relies on the SAML 2 messages. The user communicates 
 
 8\) End user can access the desired Service Provider.
 
-In addition to the login procedure, the specification describes SAML logout<sup id="reference_3">[\[3\]](#footnote_3)</sup>.
+In addition to the login procedure, the specification describes SAML logout<sup name="reference_3">[\[1\]](#footnote_1)</sup>.
 
 ## Reference ##
-<b id="footnote_1">1.</b> [^](#reference_1) Direktoratet for forvaltning og IKT. (2014). Integrasjonsguide for ID-porten.<br/>
-<b id="footnote_2">2.</b> [^](#reference_2) Nets Norway AS. (Januar 2015). E-Ident Integration Guide. Retrieved from https://www.nets.eu/dk-da/l%C3%B8sninger/nemid/signering-identificering/Documents/Nets%20E-Ident%20Integration%20guide_EN.pdf<br/>
-<b id="footnote_3">3.</b> [^](#reference_3) Direktoratet for forvaltning og IKT. (2014). Integrasjonsguide for ID-porten.
+<b name="footnote_1">1.</b> [^](#reference_1) [^](#reference_3) Direktoratet for forvaltning og IKT. (2014). Integrasjonsguide for ID-porten.<br/>
+<b name="footnote_2">2.</b> [^](#reference_2) Nets Norway AS. (Januar 2015). E-Ident Integration Guide. Retrieved from https://www.nets.eu/dk-da/l%C3%B8sninger/nemid/signering-identificering/Documents/Nets%20E-Ident%20Integration%20guide_EN.pdf

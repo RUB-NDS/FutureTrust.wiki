@@ -1,4 +1,4 @@
-There are many approaches, which can be used to authenticate a user. For instance, one eID service can support username/password as well as smartcard based authentication. In the following, the existing authentication methods are summarized. Details regarding the exact authentication scheme with a reference to the official documentation are then described below. If the details are not explicitly provided, we refer to<sup id="reference_1">[\[1\]](#footnote_1)</sup>, which is based on the results of the STORK 2.0 project<sup id="reference_2">[\[2\]](#footnote_2)</sup>.
+There are many approaches, which can be used to authenticate a user. For instance, one eID service can support username/password as well as smartcard based authentication. In the following, the existing authentication methods are summarized. Details regarding the exact authentication scheme with a reference to the official documentation are then described below. If the details are not explicitly provided, we refer to<sup name="reference_1">[\[1\]](#footnote_1)</sup>, which is based on the results of the STORK 2.0 project<sup name="reference_2">[\[2\]](#footnote_2)</sup>.
 
 | Country                                                 | Username / password | Soft-certificate | Smartcard | Mobile eID | Other                                                            |
 | :------------------------------------------------------ | :------------------ | :--------------- | :-------- | :--------- | :--------------------------------------------------------------- |
@@ -37,5 +37,5 @@ There are many approaches, which can be used to authenticate a user. For instanc
 | [eIDAS](eIDAS-Authentication-Methods)                   |                     |                  |           |            |                                                                  |
 
 ## References ##
-<b id="footnote_1">1.</b> [^](#reference_1) Leitold, H. (2016). Presentation at COINS Summerschool. STORK and STORK 2.0.<br/>
-<b id="footnote_2">2.</b> [^](#reference_2) STORK 2.0. (2014). Retrieved from https://www.eid-stork2.eu/
+<b name="footnote_1">1.</b> [^](#reference_1) Leitold, H. (2016). Presentation at COINS Summerschool. STORK and STORK 2.0.<br/>
+<b name="footnote_2">2.</b> [^](#reference_2) STORK 2.0. (2014). Retrieved from https://www.eid-stork2.eu/

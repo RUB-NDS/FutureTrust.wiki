@@ -1,4 +1,4 @@
-We analyze different properties of the eID services: supported authentication mechanisms (username/password or smartcard), supported Single Sign-On protocols (e.g. SAML<sup id="reference_1">[\[1\]](#footnote_1)</sup>, OpenID<sup id="reference_2">[\[2\]](#footnote_2)</sup>, OpenID Connect<sup id="reference_3">[\[3\]](#footnote_3)</sup>), and supported/required devices (e.g. browser, mobile device, native application). Our analysis is conducted by investigating the eID service metadata as well as by testing the provided endpoints (if available).
+We analyze different properties of the eID services: supported authentication mechanisms (username/password or smartcard), supported Single Sign-On protocols (e.g. SAML<sup name="reference_1">[\[1\]](#footnote_1)</sup>, OpenID<sup name="reference_2">[\[2\]](#footnote_2)</sup>, OpenID Connect<sup name="reference_3">[\[3\]](#footnote_3)</sup>), and supported/required devices (e.g. browser, mobile device, native application). Our analysis is conducted by investigating the eID service metadata as well as by testing the provided endpoints (if available).
 
 In the following, we provide a generic overview regarding the different eID infrastructures and the supported authentication mechanisms. The results provide a common basis to compare the interoperability of different infrastructures, regarding their security and compatibility. 
 
@@ -41,6 +41,6 @@ The following table gives a general overview of the authentication protocols use
 
 ## References ##
 
-<b id="footnote_1">1.</b> [^](#reference_1) SAML 2.0. (2005, March 15). OASIS Standard. Retrieved from Metadata for the OASIS Security Assertion Markup Language (SAML) V2.0: http://docs.oasis-open.org/security/saml/v2.0/saml-metadata-2.0-os.pdf<br/>
-<b id="footnote_2">2.</b> [^](#reference_2) (OIDF), T. O. (2007, December). OpenID Authentication 2.0 - Final. Tech. rep. Retrieved from http://openid.net/specs/openid-authentication-2\_0.html<br/>
-<b id="footnote_3">3.</b> [^](#reference_3) (OIDF), T. O. (2014, February). OpenID Connect Core 1.0. Retrieved from http://openid.net/specs/openid-connect-core-1_0.html
+<b name="footnote_1">1.</b> [^](#reference_1) SAML 2.0. (2005, March 15). OASIS Standard. Retrieved from Metadata for the OASIS Security Assertion Markup Language (SAML) V2.0: http://docs.oasis-open.org/security/saml/v2.0/saml-metadata-2.0-os.pdf<br/>
+<b name="footnote_2">2.</b> [^](#reference_2) (OIDF), T. O. (2007, December). OpenID Authentication 2.0 - Final. Tech. rep. Retrieved from http://openid.net/specs/openid-authentication-2\_0.html<br/>
+<b name="footnote_3">3.</b> [^](#reference_3) (OIDF), T. O. (2014, February). OpenID Connect Core 1.0. Retrieved from http://openid.net/specs/openid-connect-core-1_0.html

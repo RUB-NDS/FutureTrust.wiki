@@ -16,7 +16,7 @@ The NemID JavaScript client integration flow (DanID)
 
 Additionally, as part of the adoption of the eIDAS Regulation, the Danish Agency for Digitasation lunched a pilot project to estimate the technological challenges of cross-country eID-based authentication.
 
-The result of the project was the possibility to login on to a Swedish online service using a Danish NemID, which was shown at CeBIT 2015. Currently, Denmark works on an eID gateway implementing the eIDAS Regulation. It is expected that the project is completed by September 2018<sup id="reference_1">[\[1\]](#footnote_1)</sup>.
+The result of the project was the possibility to login on to a Swedish online service using a Danish NemID, which was shown at CeBIT 2015. Currently, Denmark works on an eID gateway implementing the eIDAS Regulation. It is expected that the project is completed by September 2018<sup name="reference_1">[\[1\]](#footnote_1)</sup>.
 
 ## References ##
-<b id="footnote_1">1.</b> [^](#reference_1) https://www.digst.dk/Servicemenu/English/News/In-the-future-Danes-will-be-able-to-use-NemID-to-log-on-to-foreign-public-online-services
+<b name="footnote_1">1.</b> [^](#reference_1) https://www.digst.dk/Servicemenu/English/News/In-the-future-Danes-will-be-able-to-use-NemID-to-log-on-to-foreign-public-online-services

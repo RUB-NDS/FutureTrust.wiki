@@ -1,4 +1,4 @@
-France specified a system for identification and authentication known as “France Connect”<sup id="reference_1">[\[1\]](#footnote_1)</sup>. The development of France Connect started in 2014, and in 2015 the first test application was released. France Connect relies on the OpenID Connect protocol for the user authentication.
+France specified a system for identification and authentication known as “France Connect”<sup name="reference_1">[\[1\]](#footnote_1)</sup>. The development of France Connect started in 2014, and in 2015 the first test application was released. France Connect relies on the OpenID Connect protocol for the user authentication.
 
 In the following section, we describe how the protocol works.
 
@@ -22,14 +22,14 @@ An abstract overview of the protocol flow in France Connect is depicted in the F
 1. The IdP responds with the data in step 9.
 1. The next steps, depicted in the Figure 1, address the logout of the user at the SP and thus will not be explained further.
 
-The authentication flow strictly follows the OpenID Connect specification by using the code flow (Section 3.1)<sup id="reference_2">[\[2\]](#footnote_2)</sup>. Interestingly, France Connect does not specify the usage of additional security mechanisms like PKCE<sup id="reference_3">[\[3\]](#footnote_3)</sup>.
+The authentication flow strictly follows the OpenID Connect specification by using the code flow (Section 3.1)<sup name="reference_2">[\[2\]](#footnote_2)</sup>. Interestingly, France Connect does not specify the usage of additional security mechanisms like PKCE<sup name="reference_3">[\[3\]](#footnote_3)</sup>.
 
 ![France Connect protocol flow](images/image7.png)
 
-Figure 1 France Connect protocol flow<sup id="reference_4">[\[4\]](#footnote_4)</sup>
+Figure 1 France Connect protocol flow<sup name="reference_4">[\[4\]](#footnote_4)</sup>
 
 ## References ##
-<b id="footnote_1">1.</b> [^](#reference_1) FranceConnect. (2017). Mon projet FranceConnect. Mon projet FranceConnect. Von https://franceconnect.gouv.fr/fournisseur-service abgerufen<br/>
-<b id="footnote_2">2.</b> [^](#reference_2) (OIDF), T. O. (2 2014). OpenID Connect Core 1.0. Retrieved from http://openid.net/specs/openid-connect-core-1_0.htmln<br/>
-<b id="footnote_3">3.</b> [^](#reference_3) Sakimura, N., Bradley, J., & Agarwal, N. (2015). Proof Key for Code Exchange by OAuth Public Clients. Proof Key for Code Exchange by OAuth Public Clients. Von https://tools.ietf.org/html/rfc7636 abgerufen<br/>
-<b id="footnote_4">4.</b> [^](#reference_4) https://franceconnect.gouv.fr/fournisseur-service 
+<b name="footnote_1">1.</b> [^](#reference_1) FranceConnect. (2017). Mon projet FranceConnect. Mon projet FranceConnect. Retrieved from https://franceconnect.gouv.fr/fournisseur-service<br/>
+<b name="footnote_2">2.</b> [^](#reference_2) (OIDF), T. O. (2 2014). OpenID Connect Core 1.0. Retrieved from http://openid.net/specs/openid-connect-core-1_0.htmln<br/>
+<b name="footnote_3">3.</b> [^](#reference_3) Sakimura, N., Bradley, J., & Agarwal, N. (2015). Proof Key for Code Exchange by OAuth Public Clients. Proof Key for Code Exchange by OAuth Public Clients. Retrieved from https://tools.ietf.org/html/rfc7636<br/>
+<b name="footnote_4">4.</b> [^](#reference_4) https://franceconnect.gouv.fr/fournisseur-service 

@@ -1,14 +1,14 @@
-The authentication in UK is defined in the GOV.UK profile<sup id="reference_1">[\[1\]](#footnote_1)</sup>.
+The authentication in UK is defined in the GOV.UK profile<sup name="reference_1">[\[1\]](#footnote_1)</sup>.
 
 The following participants are involved:
 - Identity Provider (IdP): The IdP is an organization in the private sector, which verifies the identity of the users and identifies them on the RP.
 - GOV.UK Verify Hub (Hub): The infrastructure managing the interaction between users, RPs, IdPs and the matching service. In other words, the Hub mediates all interactions between the IdP and RP.
 - Relying Party/Government Service (RP): The RP offers a service requiring user authentication.
-- Matching Service (MS): The MS “… matches a user’s assured identity to a local identifier in the service’s records to allow them to use the service”<sup id="reference_2">[\[2\]](#footnote_2)</sup>.
+- Matching Service (MS): The MS “… matches a user’s assured identity to a local identifier in the service’s records to allow them to use the service”<sup name="reference_2">[\[2\]](#footnote_2)</sup>.
 
 ![Architecture of "GOV.UK Verify" and protocol flow (Team, 2015)](images/image15.png)
 
-Figure 1: Architecture of "GOV.UK Verify" and protocol flow<sup id="reference_3">[\[3\]](#footnote_3)</sup>
+Figure 1: Architecture of "GOV.UK Verify" and protocol flow<sup name="reference_3">[\[2\]](#footnote_2)</sup>
 
 ![Abstract Overview of the protocol flow in “FCCX” and "GOV.UK Verify" (Brandao, Christin, Danezis, & others, 2015)](images/image16.png)
 
@@ -22,10 +22,8 @@ A more technical protocol overview is available in the following figure.
 
 ![Abstract Overview of the protocol flow in “FCCX” and "GOV.UK Verify" (Brandao, Christin, Danezis, & others, 2015)](images/image18.png)
 
-Figure 3: GO.UKVerify protocol flow<sup id="reference_4">[\[4\]](#footnote_4)</sup>
+Figure 3: GO.UKVerify protocol flow<sup name="reference_4">[\[1\]](#footnote_1)</sup>
 
 ## References ##
-<b id="footnote_1">1.</b> [^](#reference_1) Pegman, M., Cooper, A., & Dunn, S. (August 2015). Identity Assurance Hub Service SAML 2.0 Profile v1.2a. Identity Assurance Hub Service SAML 2.0 Profile v1.2a.<br/>
-<b id="footnote_2">2.</b> [^](#reference_2) Team, I. A. (November 2015). Identity Assurance Documentation. Identity Assurance Documentation.<br/>
-<b id="footnote_3">3.</b> [^](#reference_3) Team, I. A. (November 2015). Identity Assurance Documentation. Identity Assurance Documentation.<br/>
-<b id="footnote_4">4.</b> [^](#reference_4) Pegman, M., Cooper, A., & Dunn, S. (August 2015). Identity Assurance Hub Service SAML 2.0 Profile v1.2a. Identity Assurance Hub Service SAML 2.0 Profile v1.2a.
+<b name="footnote_1">1.</b> [^](#reference_1) [^](#reference_4) Pegman, M., Cooper, A., & Dunn, S. (August 2015). Identity Assurance Hub Service SAML 2.0 Profile v1.2a. Identity Assurance Hub Service SAML 2.0 Profile v1.2a.<br/>
+<b name="footnote_2">2.</b> [^](#reference_2) [^](#reference_3) Team, I. A. (November 2015). Identity Assurance Documentation. Identity Assurance Documentation.
