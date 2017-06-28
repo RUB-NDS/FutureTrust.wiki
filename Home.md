@@ -1,9 +1,9 @@
 This Wiki documents existing governmental and commercial eID services. It investigates the usage of authentication schemes and protocols and their security properties. In particular, it concentrates on three major protocols: SAML, OpenID, and OpenID Connect. It shows how these protocols are used in different countries, which authentication methods are used, and how the issued authentication tokens are transported over secure channels.
 
 It is divided into the following sections:
-* [Analysis Overview](Analysis-Overview)
-* [Supported Authentication Methods](Supported-Authentication-Methods)
-
+* [[Analysis Overview]]
+* [[Supported Authentication Methods]]
+* [[Security of the Transport Layer]]
 ## Contributors ##
 
 The following partners contributed to this analysis:
