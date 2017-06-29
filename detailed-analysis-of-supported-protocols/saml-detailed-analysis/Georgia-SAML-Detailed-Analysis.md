@@ -1,0 +1,1 @@
+Currently, Georgia does not support eIDAS, but it is planned for 2017-2018.

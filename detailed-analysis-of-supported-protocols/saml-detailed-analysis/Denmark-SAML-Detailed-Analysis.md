@@ -1,0 +1,1 @@
+Denmark is currently in the process of implementing eIDAS. It provides the first pilot implementation based on the OIOSAML framework.
