@@ -61,6 +61,8 @@ eIDAS-Connectors must support isPassive. The value should be set to “false”.
 
 RequestedAuthnContext shall be used to indicate the requested eIDAS Levels of Assurance. Implementations must support the eIDAS Levels of Assurance (LoA). Possible LoA values are listed in Table 6 Possible Levels of Assurance. eIDAS-Connectors should request a specific LoA. eIDAS-Connectors requesting a LoA must limit the value of the comparison attribute of RequestedAuthnContext to "minimum".
 
+| Levels of Assurance                    |
+| :------------------------------------- |
 | http://eidas.europa.eu/LoA/low         |
 | http://eidas.europa.eu/LoA/substantial |
 | http://eidas.europa.eu/LoA/high        |
