@@ -23,7 +23,7 @@ A SAML authentication process is as follows (cf. the sequence diagram in Figure 
 
 ![Message flow for the Austrian eID](images/image5.png)
 
-Figure 1 Message flow for the Austrian eID
+Figure 1: Message flow for the Austrian eID
 
 ## References ##
 

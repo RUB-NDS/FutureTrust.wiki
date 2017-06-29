@@ -19,34 +19,34 @@ In the following we summarize the properties of cryptographic algorithms used to
 | https://www.w3.org/2008/xmlsec/namespaces.html#aes128-gcm |
 | https://www.w3.org/2008/xmlsec/namespaces.html#aes256-gcm |
 
-Table 1 Content Encryption Algorithms
+Table 1: Content Encryption Algorithms
 
 | Algorithm                                       | Minimal key length |
 | :---------------------------------------------- | :----------------- |
 | http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p | 3072               |
 | http://www.w3.org/2009/xmlenc11#rsa-oaep        | 3072               |
 
-Table 2 Key Transport Algorithms
+Table 2: Key Transport Algorithms
 
 | Algorithm                                              | Minimal key length |
 | :----------------------------------------------------- | :----------------- |
 | https://www.w3.org/2008/xmlsec/namespaces.html#ECDH-ES | 256                |
 
-Table 3 Key Agreement Algorithms
+Table 3: Key Agreement Algorithms
 
 | Algorithm                                                                   | Minimal key length |
 | :-------------------------------------------------------------------------- | :----------------- |
 | https://www.w3.org/TR/2002/REC-xmlenc-core-20021210/Overview.html#kw-aes128 | 128                |
 | https://www.w3.org/TR/2002/REC-xmlenc-core-20021210/Overview.html#kw-aes256 | 256                |
 
-Table 4 Key Wrapping Algorithms
+Table 4: Key Wrapping Algorithms
 
 | Algorithm  | Minimal key length |
 | :--------- | :----------------- |
 | RSASSA-PSS | 3072               |
 | ECDSA      | 256                |
 
-Table 5 Signature Algorithms
+Table 5: Signature Algorithms
 
 In the following the structure of the SAML messages is explained. The information is taken from<sup name="reference_3">[\[3\]](#footnote_3)</sup>.
 
@@ -67,7 +67,7 @@ RequestedAuthnContext shall be used to indicate the requested eIDAS Levels of As
 | http://eidas.europa.eu/LoA/substantial |
 | http://eidas.europa.eu/LoA/high        |
 
-Table 6 Possible Levels of Assurance
+Table 6: Possible Levels of Assurance
 
 #### SAML Response ####
 The HTTP POST binding shall be used for this message.

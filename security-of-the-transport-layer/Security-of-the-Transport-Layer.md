@@ -36,4 +36,4 @@ In addition to the authentication protocols and authentication methods, we analy
 | [United Kingdom](United-Kingdom-Security-of-the-Transport-Layer) |           |                                                         |                                                 |
 | [eIDAS](eIDAS-Security-of-the-Transport-Layer)                   |           | TLS 1.2 (required), TLS 1.1 (optional)                  | See [[eIDAS Security of the Transport Layer]]   |
 
-Tabel 1 Usage of the Transport Layer Security protocol in eID services
+Tabel 1: Usage of the Transport Layer Security protocol in eID services

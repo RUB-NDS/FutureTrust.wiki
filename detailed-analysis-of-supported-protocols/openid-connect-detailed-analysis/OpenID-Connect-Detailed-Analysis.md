@@ -33,3 +33,5 @@
 | [Turkey](Turkey-OpenID-Connect-Detailed-Analysis)                 |               |               |               |
 | [United Kingdom](United-Kingdom-OpenID-Connect-Detailed-Analysis) |               |               |               |
 | [eIDAS](eIDAS-OpenID-Connect-Detailed-Analysis)                   |               |               |               |
+
+Table 1: Properties of the OpenID Connect protocol in eID specifications

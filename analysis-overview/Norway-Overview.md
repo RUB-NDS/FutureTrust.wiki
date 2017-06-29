@@ -8,7 +8,7 @@ The architecture consists of the following parts, see Figure 1:
 
 ![Norwegian eID Service Architecture (Direktoratet for forvaltning og IKT, 2014)](images/image14.png)
 
-Figure 1 Norwegian eID Service Architecture (Direktoratet for forvaltning og IKT, 2014)
+Figure 1: Norwegian eID Service Architecture (Direktoratet for forvaltning og IKT, 2014)
 
 The authentication process relies on the SAML 2 messages. The user communicates with the ID-Porten using SAML HTTP Redirect/POST binding. The direct communication between the Service Provider and ID-Porten is established with the SAML SOAP binding. The process works as follows:
 

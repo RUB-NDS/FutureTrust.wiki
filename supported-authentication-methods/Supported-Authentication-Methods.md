@@ -36,6 +36,8 @@ There are many approaches, which can be used to authenticate a user. For instanc
 | [United Kingdom](United-Kingdom-Authentication-Methods) |                     |                  |           |            |                                                                  |
 | [eIDAS](eIDAS-Authentication-Methods)                   |                     |                  |           |            |                                                                  |
 
+Table 1: Supported user authentication methods
+
 ## References ##
 <b name="footnote_1">1.</b> [^](#reference_1) Leitold, H. (2016). Presentation at COINS Summerschool. STORK and STORK 2.0.<br/>
 <b name="footnote_2">2.</b> [^](#reference_2) STORK 2.0. (2014). Retrieved from https://www.eid-stork2.eu/

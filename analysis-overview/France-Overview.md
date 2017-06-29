@@ -26,7 +26,7 @@ The authentication flow strictly follows the OpenID Connect specification by usi
 
 ![France Connect protocol flow](images/image7.png)
 
-Figure 1 France Connect protocol flow<sup name="reference_4">[\[4\]](#footnote_4)</sup>
+Figure 1: France Connect protocol flow<sup name="reference_4">[\[4\]](#footnote_4)</sup>
 
 ## References ##
 <b name="footnote_1">1.</b> [^](#reference_1) FranceConnect. (2017). Mon projet FranceConnect. Mon projet FranceConnect. Retrieved from https://franceconnect.gouv.fr/fournisseur-service<br/>

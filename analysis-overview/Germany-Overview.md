@@ -19,7 +19,7 @@ In the first message flow (SOAP initiation) the eService generates a unique URL,
 
 ![General message flow during initiation (SOAP) (BSI TR-03130-1, 2016)](images/image8.png)
 
-Figure 1 General message flow during initiation (SOAP) (BSI TR-03130-1, 2016)<sup name="reference_4">[\[2\]](#footnote_2)</sup> 
+Figure 1: General message flow during initiation (SOAP) (BSI TR-03130-1, 2016)<sup name="reference_4">[\[2\]](#footnote_2)</sup> 
 
 In the second message flow (SOAP interaction) the following steps are performed (see Figure 2):
 
@@ -35,7 +35,7 @@ In the second message flow (SOAP interaction) the following steps are performed 
 
 ![General message flow during SOAP interaction (BSI TR-03130-1, 2016)](images/image9.png)
 
-Figure 2 General message flow during SOAP interaction (BSI TR-03130-1, 2016)<sup name="reference_5">[\[2\]](#footnote_2)</sup>
+Figure 2: General message flow during SOAP interaction (BSI TR-03130-1, 2016)<sup name="reference_5">[\[2\]](#footnote_2)</sup>
 
 In the last message flow (SOAP completion) the following steps are performed (see Figure 3):
 
@@ -45,7 +45,7 @@ In the last message flow (SOAP completion) the following steps are performed (se
 
 ![General message flow during completion (SOAP) (BSI TR-03130-1, 2016)](images/image10.png)
 
-Figure 3 General message flow during completion (SOAP) (BSI TR-03130-1, 2016)<sup name="reference_6">[\[2\]](#footnote_2)</sup>
+Figure 3: General message flow during completion (SOAP) (BSI TR-03130-1, 2016)<sup name="reference_6">[\[2\]](#footnote_2)</sup>
 
 ### SAML Profile ###
 
@@ -62,13 +62,13 @@ In the first message flow (Initiation) the following steps are performed (see Fi
 
 ![General message flow during SAML Initiation (BSI TR-03130-1, 2016)](images/image11.png)
 
-Figure 4 General message flow during SAML Initiation (BSI TR-03130-1, 2016)<sup name="reference_8">[\[2\]](#footnote_2)</sup>
+Figure 4: General message flow during SAML Initiation (BSI TR-03130-1, 2016)<sup name="reference_8">[\[2\]](#footnote_2)</sup>
 
 The second message flow (Interaction) is identical to the message flow presented in the SOAP message profile. The eID-Client communicates with SAML Processor instead of eService. See Figure 5.
 
 ![General message flow during SAML Interaction (BSI TR-03130-1, 2016)](images/image12.png)
 <sup name="reference_9">[\[2\]](#footnote_2)</sup>
-Figure 5 General message flow during SAML Interaction (BSI TR-03130-1, 2016)
+Figure 5: General message flow during SAML Interaction (BSI TR-03130-1, 2016)
 
 The last message flow (Completion) proceeds in these steps (See Figure 6):
 
@@ -80,7 +80,7 @@ The last message flow (Completion) proceeds in these steps (See Figure 6):
 
 ![General message flow during SAML Completion (BSI TR-03130-1, 2016)](images/image13.png)
 
-Figure 6 General message flow during SAML Completion (BSI TR-03130-1, 2016)<sup name="reference_10">[\[2\]](#footnote_2)</sup>
+Figure 6: General message flow during SAML Completion (BSI TR-03130-1, 2016)<sup name="reference_10">[\[2\]](#footnote_2)</sup>
 
 ### Implementations ###
 There are several implementations of German eID services.

@@ -22,17 +22,17 @@ For the description of the eIDAS architecture the following definitions are used
 
 The protocol flow between these parties works as follows:
 
-1) The relying party sends an authentication request to an eIDAS-Connector. The request may contain the identifier of the sending member state, if the relying party already knows which Sending member state is used. The request also contains a Level of Assurance (LoA) which has to be fulfilled by the Sending member state.
+1\) The relying party sends an authentication request to an eIDAS-Connector. The request may contain the identifier of the sending member state, if the relying party already knows which Sending member state is used. The request also contains a Level of Assurance (LoA) which has to be fulfilled by the Sending member state.
 
-2) The eIDAS-Connector asks the relying party which member state should be used, if this was not already stated in the authentication request.
+2\) The eIDAS-Connector asks the relying party which member state should be used, if this was not already stated in the authentication request.
 
-3) The eIDAS-Connector sends a SAML-AuthenticationRequest, which contains the type and name of the relying party to the eIDAS-Service of the Sending member state. The desired Level of Assurance is specified in the request.
+3\) The eIDAS-Connector sends a SAML-AuthenticationRequest, which contains the type and name of the relying party to the eIDAS-Service of the Sending member state. The desired Level of Assurance is specified in the request.
 
-4) The eIDAS-Service verifies the authenticity of the SAML-AuthenticationRequest. If it cannot serve the required Level of Assurance, it returns with an error.
+4\) The eIDAS-Service verifies the authenticity of the SAML-AuthenticationRequest. If it cannot serve the required Level of Assurance, it returns with an error.
 
-5) The eIDAS-Service performs the authentication of the user in the Sending member state which fulfills the specified Level of Assurance and sends a SAML-AuthnResponse to the eIDAS-Connector.
+5\) The eIDAS-Service performs the authentication of the user in the Sending member state which fulfills the specified Level of Assurance and sends a SAML-AuthnResponse to the eIDAS-Connector.
 
-6) The eIDAS-Connector verifies the SAML-AuthnResponse and sends the received authenticated person identification data to the relying party.
+6\) The eIDAS-Connector verifies the SAML-AuthnResponse and sends the received authenticated person identification data to the relying party.
 
 ## References ##
 <b name="footnote_1">1.</b> [^](#reference_1) Commission Implementing Regulation (EU) 2015/1502 of 8 September 2015 on setting out minimum technical specifications and procedures for assurance levels for electronic identification means pursuant to Article 8(3) of Regulation (EU) No 910/2014. (September 2015). Retrieved from http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:JOL_2015_235_R_0002<br/>

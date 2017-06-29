@@ -2,7 +2,7 @@ We analyze different properties of the eID services: supported authentication me
 
 In the following, we provide a generic overview regarding the different eID infrastructures and the supported authentication mechanisms. The results provide a common basis to compare the interoperability of different infrastructures, regarding their security and compatibility. 
 
-The following table gives a general overview of the authentication protocols used in eID services. 
+Table 1 gives a general overview of the authentication protocols used in eID services. 
 
 | Country                                   | SAML               | OpenID                               | OpenID Connect | Other Protocols        |
 | :---------------------------------------- | :----------------- | :----------------------------------- | :------------- | :--------------------- |
@@ -38,6 +38,8 @@ The following table gives a general overview of the authentication protocols use
 | [Turkey](Turkey-Overview)                 |                    |                                      |                |                        |
 | [United Kingdom](United-Kingdom-Overview) | Yes                | No                                   | No             | SAML (Attribute Query) |
 | [eIDAS](eIDAS-Overview)                   | Yes                |                                      |                |                        |
+
+Table 1: General overview of eID services
 
 ## References ##
 

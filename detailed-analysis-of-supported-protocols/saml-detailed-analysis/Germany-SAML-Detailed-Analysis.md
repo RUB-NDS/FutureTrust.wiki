@@ -58,7 +58,7 @@ AuthnRequestExtension has an attribute Version with the value “2”, and conta
 | AgeVerification   | eid:AgeVerificationRequestType       |
 | PlaceVerification | eid:PlaceVerificationRequestType     |
 
-Table 1 SAML request attributes<sup name="reference_4">[\[1\]](#footnote_1)</sup>
+Table 1: SAML request attributes<sup name="reference_4">[\[1\]](#footnote_1)</sup>
 
 #### Response ####
 ```xml
@@ -149,7 +149,7 @@ The following rules apply to the elements contained in an Assertion element:
 | AgeVerification   | eid:AgeVerificationResultType        |
 | PlaceVerification | eid:PlaceVerificationResultType      |
 
-Table 2 SAML response attributes<sup name="reference_5">[\[1\]](#footnote_1)</sup>
+Table 2: SAML response attributes<sup name="reference_5">[\[1\]](#footnote_1)</sup>
 
 ## References ##
 <b name="footnote_1">1.</b> [^](#reference_1) [^](#reference_2) [^](#reference_4) [^](#reference_5) BSI TR-03130-1. (2016, November 16). Federal Office for Information Security (Bundesamt für Sicherheit in der Informationstechnik, BSI). eID-Server Part 1: Functional Specification. https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03130/TR-03130_TR-eID-Server_Part1.pdf?__blob=publicationFile: Technical Guideline 03130-1, Version 2.0.2.<br/>

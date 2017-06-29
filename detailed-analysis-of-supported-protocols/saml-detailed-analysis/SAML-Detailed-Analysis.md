@@ -38,7 +38,7 @@ The results of our analysis for the SAML protocol are summarized in Table 1. The
 | [United-Kingdom](United-Kingdom-SAML-Detailed-Analysis) |                | HTTP POST, Metadata Structures, Metadata Interoperation |           |
 | [eIDAS](eIDAS-SAML-Detailed-Analysis)                   | Must be signed | HTTP POST, HTTP Redirect                                |           |
 
-Table 1 Properties of the SAML protocol in eID specifications
+Table 1: Properties of the SAML protocol in eID specifications
 
 Table 2 analyzes which elements of the SAML Request/Response are encrypted or signed.
 
@@ -78,4 +78,4 @@ Table 2 analyzes which elements of the SAML Request/Response are encrypted or si
 | [United Kingdom](United-Kingdom-SAML-Detailed-Analysis) | AuthnRequest                  |                                  | Response and Assertion(s)      | Assertion(s)                      |
 | [eIDAS](eIDAS-SAML-Detailed-Analysis)                   | AuthnRequest                  | ---                              | Response                       | Assertion                         |
 
-Table 2 Properties of the SAML messages
+Table 2: Properties of the SAML messages

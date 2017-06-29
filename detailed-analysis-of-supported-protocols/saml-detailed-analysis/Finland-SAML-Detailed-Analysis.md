@@ -28,7 +28,7 @@ The Finnish Trust Network protocol profile mandates the usage of the following a
 | dateOfBirth      | Date of Birth           |
 | PersonIdentifier | Uniqueness Identifier   |
 
-Table 1 Required attributes in the Finnish Trust Network protocol profile and their mapping to eIDAS
+Table 1: Required attributes in the Finnish Trust Network protocol profile and their mapping to eIDAS
 
 Further optional and recommended attributes used in the Finnish Trust Network protocol profile can be found in Section 2.4 in (Viestintävirasto. Finnish Communications Regulatory Authority (FICORA), 2016)<sup name="reference_5">[\[1\]](#footnote_1)</sup>.
 
