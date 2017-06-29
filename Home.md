@@ -3,6 +3,7 @@ This Wiki documents existing governmental and commercial eID services. It invest
 It is divided into the following sections:
 * [[Analysis Overview]]
 * [[Supported Authentication Methods]]
+* [[Detailed Analysis of Supported Protocols]]
 * [[Security of the Transport Layer]]
 ## Contributors ##
 
